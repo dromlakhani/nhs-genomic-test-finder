@@ -1,0 +1,11 @@
+{
+  "name": "nhs-genomic-test-finder",
+  "version": "1.0.0",
+  "description": "Look up NHS England genomic tests for rare and inherited diseases. Covers 457 clinical indications from the National Genomic Test Directory v9.0 (April 2026). Returns R-codes, target gene panels, test methods, and commissioning categories (Core / Specialised / Highly Specialised).",
+  "author": {
+    "name": "Om Lakhani / Mellitus Health Tech",
+    "email": "dromlakhani@mellitushealthtech.com"
+  },
+  "keywords": ["NHS", "genomics", "rare disease", "genomic test directory", "R-codes", "genetics", "UK"],
+  "license": "MIT"
+}
